@@ -16,21 +16,29 @@ Giovanny Riveros | gbricenor@ucentral.edu.co | Asesor
 ## **OBJETIVO**
 
 ***
-El objetivo principal de **UTRIVIA** es crear un juego de trivia  educativo que no solo divierta a los jugadores, sino que también les permita aprender cosas nuevas de una manera divertida e interactiva. El juego está diseñado para ser accesible para todos, desde niños hasta adultos, y tiene el potencial de convertirse en un recurso educativo valioso, además de una fuente de entretenimiento.
-
+El objetivo principal de **UTRIVIA** es proporcionar una experiencia de juego de trivia que maximice la diversión y el entretenimiento de los jugadores. Queremos ofrecer un juego que no solo sea desafiante y educativo, sino que también proporcione horas de disfrute para jugadores de todas las edades. A través de las categorías y el modo de juego, UTRIVIA está diseñado para atraer a una audiencia diversa, manteniéndolos enganchados y entretenidos mientras ponen a prueba sus conocimientos de manera interactiva.
 ***
 
 ## **Requisitos Funcionales**
 
-* **Gestión de Preguntas:** Creación, edición, y categorización de preguntas con múltiples opciones de respuesta.
-* **Modo de Juego:** Modo clásico
-* **Puntuación y Logros:** Sistema de puntos basado en velocidad y precisión, con logros y niveles.
-* **Autenticación:** Registro y login de usuarios, almacenamiento de estadísticas y perfiles.
+Claro, aquí tienes solo los títulos de los requisitos funcionales y no funcionales:
 
-## **Requisitos No Funcionales**
-* **Rendimiento:** Carga rápida y alta fluidez en la experiencia de juego.
-* **Escalabilidad:** Soporte para muchos usuarios concurrentes.
-* **Compatibilidad:** Compatible con dispositivos iOS, Android y PC.
+## Requisitos Funcionales
+
+1. Interacción con Preguntas
+2. Modos de Juego
+3. Sistema de Puntuación
+4. Logros y Recompensas
+5. Perfil del Jugador
+6. Personalización del Juego
+
+## Requisitos No Funcionales
+
+1. Rendimiento
+2. Escalabilidad
+3. Compatibilidad
+4. Usabilidad
+5. Seguridad
 
 
 
