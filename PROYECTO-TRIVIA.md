@@ -21,10 +21,6 @@ El objetivo principal de **UTRIVIA** es proporcionar una experiencia de juego de
 
 ## **Requisitos Funcionales**
 
-Claro, aquí tienes solo los títulos de los requisitos funcionales y no funcionales:
-
-## Requisitos Funcionales
-
 1. Interacción con Preguntas
 2. Modos de Juego
 3. Sistema de Puntuación
@@ -32,7 +28,7 @@ Claro, aquí tienes solo los títulos de los requisitos funcionales y no funcion
 5. Perfil del Jugador
 6. Personalización del Juego
 
-## Requisitos No Funcionales
+## **Requisitos No Funcionales**
 
 1. Rendimiento
 2. Escalabilidad
