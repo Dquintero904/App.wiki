@@ -30,6 +30,18 @@ El objetivo principal de **UTRIVIA** es proporcionar una experiencia de juego de
 3. Compatibilidad
 4. Usabilidad
 5. Seguridad
+## *REQUERIMIENTOS*
+
+ Codigo | Descripcion | Rol | Usuario Funcional
+ -- | -- | -- | --
+ RQ-01 | La aplicación debe permitir a los usuarios registrarse y acceder a través de credenciales únicas o mediante redes sociales.| @Admin | Usuario
+ RQ-02 | Implementar un modo de juego individual en el que los usuarios puedan responder preguntas de trivia de distintas categorías. | @Admin | Usuario
+RQ-03 | El sistema debe ofrecer un modo multijugador donde los usuarios puedan competir entre sí en partidas de trivia en tiempo real. | @Admin| Usuario
+RQ-04 |Proporcionar preguntas de trivia de categorías como historia, ciencia, entretenimiento, deportes y geografía. | @Admin | Usuario
+RQ-05 |Implementar un sistema de puntuación basado en el número de preguntas correctas y el tiempo empleado en responder. | @Admin | Usuario
+RQ-06 | Ofrecer un sistema de logros que recompense a los usuarios con medallas o trofeos por su desempeño. | @Admin | Usuario
+RQ-07 | La aplicación debe permitir que el contenido de preguntas sea actualizado de forma regular para mantener el interés de los usuarios. | @Admin | Usuario
+RQ-08 |Implementar la capacidad de jugar en equipo, donde varios usuarios puedan colaborar para resolver las preguntas de trivia. | @Admin | Usuario
 
 
 
