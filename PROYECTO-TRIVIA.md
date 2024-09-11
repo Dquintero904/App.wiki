@@ -34,14 +34,14 @@ El objetivo principal de **UTRIVIA** es proporcionar una experiencia de juego de
 
  Codigo | Descripcion | Rol | Usuario Funcional
  -- | -- | -- | --
- RQ-01 | La aplicación debe permitir a los usuarios registrarse y acceder a través de credenciales únicas o mediante redes sociales.| @Admin | Usuario
- RQ-02 | Implementar un modo de juego individual en el que los usuarios puedan responder preguntas de trivia de distintas categorías. | @Admin | Usuario
-RQ-03 | El sistema debe ofrecer un modo multijugador donde los usuarios puedan competir entre sí en partidas de trivia en tiempo real. | @Admin| Usuario
-RQ-04 |Proporcionar preguntas de trivia de categorías como historia, ciencia, entretenimiento, deportes y geografía. | @Admin | Usuario
-RQ-05 |Implementar un sistema de puntuación basado en el número de preguntas correctas y el tiempo empleado en responder. | @Admin | Usuario
-RQ-06 | Ofrecer un sistema de logros que recompense a los usuarios con medallas o trofeos por su desempeño. | @Admin | Usuario
-RQ-07 | La aplicación debe permitir que el contenido de preguntas sea actualizado de forma regular para mantener el interés de los usuarios. | @Admin | Usuario
-RQ-08 |Implementar la capacidad de jugar en equipo, donde varios usuarios puedan colaborar para resolver las preguntas de trivia. | @Admin | Usuario
+RQ-01 | La aplicación debe permitir a los usuarios registrarse y acceder mediante credenciales únicas (nombre de usuario y contraseña), o bien a través de cuentas de redes sociales como Google, Facebook, La funcionalidad debe estar protegida por medidas de seguridad que aseguren la privacidad de los datos de los usuarios y permitan la recuperación de la contraseña en caso de olvido.| @Admin | Usuario
+RQ-02 | Implementar un modo de juego individual donde los usuarios puedan seleccionar preguntas de trivia de diferentes categorías (historia, ciencia, entretenimiento, deportes, geografía, entre otras). El sistema debe generar preguntas de manera aleatoria y ofrecer opciones múltiples para responder. Los jugadores recibirán retroalimentación inmediata sobre si su respuesta fue correcta o incorrecta. | @Admin | Usuario
+RQ-03 | La aplicación debe permitir la creación de partidas multijugador en tiempo real, donde los usuarios puedan competir entre sí. Este modo debe incluir la opción de partidas privadas (invitando a amigos) o públicas (competencia con usuarios aleatorios).  | @Admin| Usuario
+RQ-04 |Proporcionar un catálogo amplio de preguntas que abarque diversas categorías, incluyendo historia, ciencia, entretenimiento, deportes y geografía, con diferentes niveles de dificultad. Las preguntas deben ser validadas y actualizadas periódicamente para garantizar su relevancia y precisión. Además, debe ser posible seleccionar las categorías de interés antes de iniciar una partida. | @Admin | Usuario
+RQ-05 |Implementar un sistema de puntuación que se base tanto en la cantidad de respuestas correctas como en el tiempo empleado para responder cada pregunta. El sistema debe recompensar las respuestas rápidas y precisas, ofreciendo bonificaciones adicionales por rachas de respuestas correctas consecutivas. | @Admin | Usuario
+RQ-06 | Desarrollar un sistema de logros que otorgue medallas, trofeos u otros reconocimientos a los usuarios según su desempeño. Estos logros pueden estar relacionados con el número de partidas ganadas, el número de preguntas respondidas correctamente, la rapidez de las respuestas, y la superación de niveles o desafíos especiales dentro del juego.| @Admin | Usuario
+RQ-07 |El sistema debe permitir que los usuarios desbloqueen nuevas categorías de preguntas, niveles de dificultad adicionales o modos de juego conforme vayan completando exitosamente las categorías o niveles anteriores. Esto crea una progresión en el juego que incentiva a los usuarios a seguir participando para descubrir más contenido| @Admin | Usuario
+RQ-08 |Implementar la capacidad de jugar en equipo, donde dos o más jugadores puedan colaborar en partidas de trivia cooperativa. Este modo debe incluir la opción de chat interno para que los jugadores puedan comunicarse y discutir las respuestas. El sistema de puntuación en equipo debe considerar tanto el desempeño individual como colectivo. | @Admin | Usuario
 ## HISTORIAL DE USUARIO
 
 Codigo | Nombre | Descripción | Responsable 
