@@ -42,6 +42,7 @@ RQ-05 |Implementar un sistema de puntuación basado en el número de preguntas c
 RQ-06 | Ofrecer un sistema de logros que recompense a los usuarios con medallas o trofeos por su desempeño. | @Admin | Usuario
 RQ-07 | La aplicación debe permitir que el contenido de preguntas sea actualizado de forma regular para mantener el interés de los usuarios. | @Admin | Usuario
 RQ-08 |Implementar la capacidad de jugar en equipo, donde varios usuarios puedan colaborar para resolver las preguntas de trivia. | @Admin | Usuario
+## HISTORIAL DE USUARIO
 
 Codigo | Nombre | Descripción | Responsable 
  -- | -- | -- | --
