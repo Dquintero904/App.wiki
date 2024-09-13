@@ -4,7 +4,7 @@
 > ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqdOu2rERS1d2fgvhnI2oczJwrd7gZyr4ZYw&s)
 
 ***
-## **OBJETIVO**
+* ## **OBJETIVO**
 
 ***
 El objetivo principal de **UTRIVIA** es proporcionar una experiencia de juego de trivia que maximice la diversión y el entretenimiento de los jugadores. Queremos ofrecer un juego que no solo sea desafiante y educativo, sino que también proporcione horas de disfrute para jugadores de todas las edades. A través de las categorías y el modo de juego, UTRIVIA está diseñado para atraer a una audiencia diversa, manteniéndolos enganchados y entretenidos mientras ponen a prueba sus conocimientos de manera interactiva.
