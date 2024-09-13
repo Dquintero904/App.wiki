@@ -2,10 +2,10 @@
 
 1. [Enunciado Del Proyecto](enunciado-del-proyecto.md)
 2. [Requisitos](Requisitos.md)
-3. [Cronograma](cronograma.md)
 ----
 
 #### Análisis
 
 1. [Requerimientos](Requerimientos.md)
 2. [Historias de Usuario](Historias-de-Usuario.md)
+3. [Casos de uso](casos de uso.md) 
