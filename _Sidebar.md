@@ -8,4 +8,4 @@
 
 1. [Requerimientos](Requerimientos.md)
 2. [Historias de Usuario](Historias-de-Usuario.md)
-3. [Casos de uso](casos de uso.md) 
+3. [Casos de uso](Casos de uso.md) 
