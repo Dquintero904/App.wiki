@@ -1,7 +1,7 @@
 #### Modelo Conceptual
 
 1. [Enunciado Del Proyecto](enunciado-del-proyecto.md)
-2. [Modelo Conceptual](modelo-conceptual.md)
+2. [Requisitos](Requisitos.md)
 3. [Cronograma](cronograma.md)
 ----
 
