@@ -1,7 +1,7 @@
 ## *CASOS DE USO*
 
- Codigo | Nombre | Prioridad | 
- -- | -- | -- | --
+ Codigo | Nombre | Prioridad 
+ -- | -- | -- 
 CU-01 | Registro de usuario| Alta
 CU-02 | Iniciar Sesión| Alta 
 CU-03 | Seleccionar categoría de trivia|Alta
