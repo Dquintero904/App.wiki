@@ -2,7 +2,7 @@
 
 |Codigo | Nombre | Complejidad |S1|
 |-- | -- | -- | --|
-|HU-001 | Registro e inicio de sesión|S- 8|
+|HU-001 | Registro e inicio de sesión|S- 8| X|
 |HU-002 |Modo de juego individual |M - 25|
 |HU-003 | Modo multijugador| M - 18|
 |HU-004 |Selección de categorías|L-20|
