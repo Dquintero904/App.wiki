@@ -1,7 +1,6 @@
 ## HISTORIAL DE USUARIO
 
-Codigo | Nombre | Complejidad |S1|s2
- -- | -- | -- | --
+Codigo | Nombre | Complejidad |S1|-- | -- | -- | --
 HU-001 | Registro e inicio de sesión|S -8|8
 HU-002 |Modo de juego individual |M| 25
 HU-003 | Modo multijugador| 18
