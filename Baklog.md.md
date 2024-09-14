@@ -1,6 +1,6 @@
 ## HISTORIAL DE USUARIO
 
-|Codigo | Nombre | Complejidad |S1|
+|Codigo | Nombre | Complejidad |S1|S2|S3|
 |-- | -- | -- | --|
 |HU-001 | Registro e inicio de sesión|S- 8| X|
 |HU-002 |Modo de juego individual |M - 25|
