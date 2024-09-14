@@ -8,5 +8,5 @@ HU-003 | Modo multijugador|M| 10
 HU-004 |Selección de categorías|L|15
 **HU-005**|**Sistema de puntuación**|**L**|**29**
 HU-006|Logros y recompensas|L|18
-HU-007 | Historial de logros|XL|16 
+HU-007 | Historial de logros|XL|32
 HU-008 |Juego en equipo |L| 10
