@@ -1,10 +1,10 @@
 ## HISTORIAL DE USUARIO
 
-Codigo | Nombre | Complejidad |S1|
+Codigo | Nombre | Complejidad |S1|s2
  -- | -- | -- | --
-HU-001 | Registro e inicio de sesión|S|8
+HU-001 | Registro e inicio de sesión|S -8|8
 HU-002 |Modo de juego individual |M| 25
-HU-003 | Modo multijugador|M| 18
+HU-003 | Modo multijugador| 18
 HU-004 |Selección de categorías|L|20
 **HU-005**|**Sistema de puntuación**|**L**|**39**
 HU-006|Logros y recompensas|L|18
