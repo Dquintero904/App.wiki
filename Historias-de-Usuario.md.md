@@ -9,4 +9,4 @@ HU-004 |Selección de categorías | Como usuario, quiero seleccionar entre difer
 HU-005 |Sistema de puntuación |Como usuario, quiero ganar puntos según mi velocidad y precisión al responder preguntas para mejorar mi puntaje general.|@Admin
 HU-006|Logros y recompensas| Como usuario, quiero recibir medallas o trofeos por mi desempeño en el juego para sentirme recompensado por mi progreso.|@Admin 
 HU-007 | Historial de logros | Como usuario, quiero ver mi historial de logros, puntuaciones y progreso para revisar mi desempeño y logros anteriores.| @Admin 
-HU-008 |Juego en equipo |Como usuario, quiero jugar en equipo con otros jugadores para colaborar en la resolución de preguntas y tener una experiencia social.|@Admin
+HU-008 |Sistema de ayuda|Como usuario, quiero tener la opción de utilizar pistas si me encuentro atascado en un nivel, para poder avanzar en el juego. Esta HU es importante para mantener el compromiso del usuario en niveles difíciles. |@Admin
