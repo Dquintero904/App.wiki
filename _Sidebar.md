@@ -14,3 +14,6 @@
 #### Formatos 
 1. [HU001](HU001.md) 
 2. [HU002](HU002.md) 
+2. [HU003](HU003.md) 
+2. [HU004](HU004.md) 
+2. [HU005](HU005.md) 
