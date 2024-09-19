@@ -7,4 +7,4 @@ HU-004 |Selección de categorías|L-20||X||
 **HU-005** |**Sistema de puntuación** |**L-45**| ||X|
 HU-006|Logros y recompensas|XL-50||| X|
 HU-007 | Historial de logros |L-40 ||X|
-HU-008 |Juego en equipo |M-20|||X|
+HU-008 |Sistema de ayuda |M-20|||X|
