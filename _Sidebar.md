@@ -12,4 +12,4 @@
 4. [Backlog](Backlog.md)
 
 #### Formatos 
-1. HU-001
+1. [HU-001](HU-001.md) 
