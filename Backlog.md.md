@@ -11,5 +11,5 @@ HU-008 |Sistema de ayuda |M-20|||X|
 ***
 Codigo | HU | S1 | Desarrollador 
 --|--|--|--
-HU-001 | Registro e inicio de sesión | 10 | Daniela Q
-HU-002 |Modo de juego individual | 16 | Camilo U
+HU-001 | Registro e inicio de sesión | S-10 | Daniela Q
+HU-002 |Modo de juego individual | M-16 | Camilo U
