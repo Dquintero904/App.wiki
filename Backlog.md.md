@@ -3,8 +3,8 @@ Codigo | Nombre | Complejidad|S1|S2|S3
 HU-001 | Registro e inicio de sesión|S -8| X| 
 HU-002 |Modo de juego individual |M-18|X||
 HU-003 | Modo multijugador|M -20||X||
-HU-004 |Selección de categorías|L-20|||X|
-**HU-005** |**Sistema de puntuación** |**L-45**|
-HU-006|Logros y recompensas|XL-50|
-HU-007 | Historial de logros |L-40 | 
+HU-004 |Selección de categorías|L-20||X||
+**HU-005** |**Sistema de puntuación** |**L-45**| ||X|
+HU-006|Logros y recompensas|XL-50||| X|
+HU-007 | Historial de logros |L-40 ||X|
 HU-008 |Juego en equipo |M-20|
