@@ -2,7 +2,7 @@
 
  Codigo | Descripcion | Rol | Usuario Funcional
  -- | -- | -- | --
-RQ-01 | La aplicación debe permitir a los usuarios registrarse y acceder mediante credenciales únicas (nombre de usuario y contraseña),  y permitan la recuperación de la contraseña en caso de olvido.| @Admin | Usuario
+RQ-01 | La aplicación debe permitir a los usuarios registrarse y acceder mediante credenciales únicas (correo y contraseña),  y permitan la recuperación de la contraseña en caso de olvido.| @Admin | Usuario
 RQ-02 | Implementar un modo de juego individual donde los usuarios puedan seleccionar preguntas de trivia de diferentes categorías (historia, ciencia, entretenimiento, deportes, geografía, entre otras). El sistema debe generar preguntas y ofrecer opciones múltiples para responder. Los jugadores recibirán retroalimentación inmediata sobre si su respuesta fue correcta o incorrecta. | @Admin | Usuario
 RQ-03 | La aplicación debe permitir al usuario repetir y reiniciar los niveles las veces que requiera hacerlo actualizando el puntaje obtenido al terminar el nivel si lo termina, en caso de no terminar no actualizara el puntaje | @Admin| Usuario
 RQ-04 |Proporcionar un catálogo amplio de preguntas que abarque diversas categorías, incluyendo historia, ciencia, entretenimiento, deportes y geografía, con diferentes niveles de dificultad. Las preguntas deben ser validadas y actualizadas periódicamente para garantizar su relevancia y precisión. Además, debe ser posible seleccionar las categorías de interés antes de iniciar una partida. | @Admin | Usuario
