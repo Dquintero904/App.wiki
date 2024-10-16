@@ -23,4 +23,4 @@
 
 ----
 #### Actualizaciones
-1. (Dailys.md)
+1. [Dailys](Dailys.md)
