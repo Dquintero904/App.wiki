@@ -8,6 +8,6 @@ Ajustes de funcionalidades en la interfaz | Corregir errores |
 Segundo commit - hecho por Camilo Uribe
 Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer
  -- | -- | --
-Empezar a implementar las funcionalidades básicas del juego  | Implemnetar arquitectura y logica que se adecue a las funcionalidades de esta HU | Seguir con la implementacion de esta logica explicada
-Integrar bibliotecas y base de datos | Generar las entidades y repositorios necesarios | Revisar la funcionalidad del CRUD
-Ajustes de funcionalidades en la interfaz | Corregir errores | 
+Empezar a implementar las funcionalidades básicas del juego  | Implementar el funcionamiento de las preguntas | Seguir con la implementación de la arquitectura
+Integrar bibliotecas room que sirve como capa de abstracción de los datos y base de datos Sqlite | Generar las entidades y repositorios necesarios | Revisar la funcionalidad del CRUD
+Ajustes de funcionalidades en la interfaz | Corregir errores y diseño de interfaz| 
