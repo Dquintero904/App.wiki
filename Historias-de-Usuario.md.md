@@ -8,5 +8,5 @@ Codigo | Nombre | Descripción | Responsable
 [HU-004](HU004.md) |Selección de categorías | Como usuario, quiero seleccionar entre diferentes categorías como historia, ciencia, entretenimiento y deportes para jugar en mi tema preferido. |@Admin
 [HU-005](HU005.md)|Sistema de puntuación |Como usuario, quiero ganar puntos según mi velocidad y precisión al responder preguntas para mejorar mi puntaje general.|@Admin
 [HU-006](HU006.md)|Logros y recompensas| Como usuario, quiero recibir medallas o trofeos por mi desempeño en el juego para sentirme recompensado por mi progreso.|@Admin 
-[HU-007](HU007.md) | Historial de logros | Como usuario, quiero ver mi historial de logros, puntuaciones y progreso para revisar mi desempeño y logros anteriores.| @Admin 
+[HU-007](HU007.md) | Historial de partidas | Como usuario, quiero ver mi historial de partidas, puntuación, tiempo en terminar las preguntas, fecha, ayudas usuadas junto con la dificultad, la categoría jugada para revisar mi desempeño.| @Admin 
 [HU-008](HU008.md) |Sistema de ayuda|Como usuario, quiero tener la opción de utilizar pistas si me encuentro atascado en un nivel, para poder avanzar en el juego. Esta HU es importante para mantener el compromiso del usuario en niveles difíciles. |@Admin
