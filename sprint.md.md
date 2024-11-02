@@ -8,3 +8,8 @@ Codigo | HU | S2 | Desarrollador
 --|--|--|--
 HU-003 | Reinicio de niveles |2|Daniela Q
 HU-004 |Selección de categorías|2|Camilo U
+
+Codigo | HU | S3 | Desarrollador 
+--|--|--|--
+HU-003 |  |2|Daniela Q
+HU-004 |Selección de categorías|2|Camilo U
