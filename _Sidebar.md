@@ -24,3 +24,7 @@
 ----
 #### Actualizaciones
 1. [Dailys](Dailys.md)
+
+### Diagramas 
+1. Diagrama de despliegue
+2. Diagrama de componentes
