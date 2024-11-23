@@ -24,3 +24,16 @@ cuarto commit -  hecho por Camilo Uribe  27 - 10 -2024
 Daniela| Empezar a implementar el inicio de una partida individual con suma de puntos| Mostrar al final de cada partida jugada el tiempo que tardo en responder las preguntas y su puntaje obtenido | Crear la interfaz para la partida y su final junto con el uso de los Appi.
 Camilo | Implementar los controladores de las entidades con sus respectivos metodos | Probar con el postman que los metodos esten bien implementados | Realizar conexion con el Appi
 Camilo | Implementar la libreria que me ayudaria a realizar la conexion de los Appi| usar la libreria Retroif en Android Studio para la conexion de los appi | Realizar las pruebas de conexion remota.
+
+quinto commit -  hecho por Daniela Quintero 6 - 11 -2024
+||Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer
+|-- | -- | -- | -- 
+Daniela| he cargado las preguntas y reviso el historial que obtiene el usuario | Realizando las pruebas necesarias y que cargue todas las partidas | Revisar que el juego cargue de manera local.
+Camilo | Generar las preguntas por categoria y dificultad (20) por cada dificultad | Realizar las pruebas de conexion y consumo de las APPIS | Implementar metodo de actualizacion de preguntas hacia el front.
+
+sexto commit -  hecho por Daniela Quintero 13 - 11 -2024
+||Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer
+|-- | -- | -- | -- 
+Daniela| Implementar base de datos local con ROOM para usar DB mysql en el movil | Realizar pruebas de funcionalidad en el movil | Realizar pruebas de metodo actualizacion de preguntas.
+Camilo |  creacion de repositorio en render para realizar conexion | Se realiza la conexion en Render para el BACK con Postgres| Realizar conexion publica de juego
+Camilo | Realizar de metodo Boolean para que el front consuma las preguntas nuevas | Implementar metodo en conexion con el front  | Realizar pruebas agregando y borrando preguntas para ver que el meotodo funcione correctamente.
