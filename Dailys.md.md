@@ -31,14 +31,14 @@ quinto commit -  hecho por Daniela Quintero 6 - 11 -2024
 Daniela| he cargado las preguntas y reviso el historial que obtiene el usuario | Realizando las pruebas necesarias y que cargue todas las partidas | Revisar que el juego cargue de manera local.
 Camilo | Generar las preguntas por categoria y dificultad (20) por cada dificultad | Realizar las pruebas de conexion y consumo de las APPIS | Implementar metodo de actualizacion de preguntas hacia el front.
 
-sexto commit -  hecho por Daniela Quintero 13 - 11 -2024
+sexto commit -  hecho por Camilo Uribe 13 - 11 -2024
 ||Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer
 |-- | -- | -- | -- 
 Daniela| Implementar base de datos local con ROOM para usar DB mysql en el movil | Realizar pruebas de funcionalidad en el movil | Realizar pruebas de metodo actualizacion de preguntas.
 Camilo |  creacion de repositorio en render para realizar conexion | Se realiza la conexion en Render para el BACK con Postgres| Realizar conexion publica de juego
 Camilo | Realizar de metodo Boolean para que el front consuma las preguntas nuevas | Implementar metodo en conexion con el front  | Realizar pruebas agregando y borrando preguntas para ver que el meotodo funcione correctamente.
 
-sexto commit -  hecho por Daniela Quintero 13 - 11 -2024
+Septimo commit -  hecho por Camilo Uribe  20 - 11 -2024
 ||Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer
 |-- | -- | -- | -- 
 Daniela| Pruebas de juego local | Ajustar funcionalidades e interfaz grafica | Configraciones finales del Front.
