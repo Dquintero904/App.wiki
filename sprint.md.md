@@ -13,3 +13,4 @@ Codigo | HU | S3 | Desarrollador
 --|--|--|--
 HU-005 | Sistema de puntuación |3|Daniela Q
 HU-007 | Historial de partidas |3|Camilo U
+HU-008 | Sistema de ayudas |3|Camilo U
