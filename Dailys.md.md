@@ -37,3 +37,10 @@ sexto commit -  hecho por Daniela Quintero 13 - 11 -2024
 Daniela| Implementar base de datos local con ROOM para usar DB mysql en el movil | Realizar pruebas de funcionalidad en el movil | Realizar pruebas de metodo actualizacion de preguntas.
 Camilo |  creacion de repositorio en render para realizar conexion | Se realiza la conexion en Render para el BACK con Postgres| Realizar conexion publica de juego
 Camilo | Realizar de metodo Boolean para que el front consuma las preguntas nuevas | Implementar metodo en conexion con el front  | Realizar pruebas agregando y borrando preguntas para ver que el meotodo funcione correctamente.
+
+sexto commit -  hecho por Daniela Quintero 13 - 11 -2024
+||Lo que he hecho | Lo que estoy haciendo | Lo que planeo hacer
+|-- | -- | -- | -- 
+Daniela| Pruebas de juego local | Ajustar funcionalidades e interfaz grafica | Configraciones finales del Front.
+Camilo | Configuracion final de funcionalidades en el BACK | Pruebas de conexion y consumo de los APPIS | -
+
